@@ -1,0 +1,16 @@
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\bin\Debug\net10.0\dedicnostRozhrani.exe
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\bin\Debug\net10.0\dedicnostRozhrani.deps.json
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\bin\Debug\net10.0\dedicnostRozhrani.runtimeconfig.json
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\bin\Debug\net10.0\dedicnostRozhrani.dll
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\bin\Debug\net10.0\dedicnostRozhrani.pdb
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\dedicnostRozhrani.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\dedicnostRozhrani.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\dedicnostRozhrani.AssemblyInfo.cs
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\dedicnostRozhrani.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\dedicnostRozhrani.sourcelink.json
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\dedicnostRozhrani.dll
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\refint\dedicnostRozhrani.dll
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\dedicnostRozhrani.pdb
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\dedicnostRozhrani.genruntimeconfig.cache
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\ref\dedicnostRozhrani.dll
+C:\Users\admin\Desktop\delta materialy\_26_27\PR2\26-27-PR2-2As1\dedicnostRozhrani\obj\Debug\net10.0\dedicnos.D164C0CD.Up2Date
